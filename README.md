@@ -22,14 +22,22 @@
 - 🏈⚾ I'm playing **fantasy football for the first time** and tinkering with fantasy baseball math. Total rookie, but having a blast
 - 🍜 Big on good food and thrilling experiences
 
+## 🧠 NeuroScribe: Turning Brain Signals into Words
+
+A hackathon project (AI + Languages track) that I built with two teammates. People with ALS and other motor conditions can lose the ability to speak, but their brains still know how. NeuroScribe takes neural activity recorded by a brain-computer interface while someone *tries* to speak and decodes it into text.
+
+- 🔬 A recurrent network (GRU), with a small per-day layer to handle signal drift, predicts phonemes from 20 ms bins of neural data
+- 📖 Those phonemes become sentences through a pronouncing-dictionary lookup and a language model
+- 📈 It reached a **13.7% phoneme error rate**, and almost **80% of words** came out correct
+- ❓ We also studied how the amount of training data, training time and signal drift affect accuracy
+
 ## ⚡ Things I've Vibecoded
 
 | Project | What it is |
 |---|---|
 | 💡 **[Lumen](https://github.com/PandaPawn84/lumen)** | A modern flashcard app for macOS built on Anki's open-source engine. It has a "Today" screen with one Study button, streaks, and a look ahead at the week. It opens your existing Anki collections and `.apkg` decks |
 | 🔺 **[Prism](https://github.com/PandaPawn84/prism)** | A quizbowl study app. You play questions from the qbreader database, and it shows which clues you missed that come up again and again. Each clue you save turns into a flashcard in Lumen |
-| 🧠 **NeuroScribe** | A hackathon project (AI + Languages track, built with two teammates) that decodes *attempted* speech from brain-computer-interface signals into text, for people with ALS who can no longer speak. A GRU model predicts phonemes from neural data, then a dictionary and language model turn them into sentences. It hit a 13.7% phoneme error rate, with almost 80% of words correct |
-| 💪 **RepUnlock** | An iPhone app that makes you earn screen time with exercise. The camera counts your push-ups, pull-ups, squats and jumping jacks, and each rep buys minutes on the apps you've blocked. It also has streaks, daily caps, a once-a-day emergency unlock, and a midnight reset |
+| 💪 **[RepUnlock](https://github.com/PandaPawn84/RepUnlock)** | An iPhone app that makes you earn screen time with exercise. The camera counts your push-ups, pull-ups, squats and jumping jacks, and each rep buys minutes on the apps you've blocked. It also has streaks, daily caps, a once-a-day emergency unlock, and a midnight reset |
 
 ## 🛠️ Currently Tinkering With (Very Much a Beginner!)
 
