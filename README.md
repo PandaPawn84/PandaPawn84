@@ -22,7 +22,7 @@
 - 🏈⚾ I'm playing **fantasy football for the first time** and tinkering with fantasy baseball math. Total rookie, but having a blast
 - 🍜 Big on good food and thrilling experiences
 
-## 🧠 NeuroScribe: Turning Brain Signals into Words
+## 🧠 [NeuroScribe](https://github.com/BHSVeritasHackathon26/VeritasHackathon26): Turning Brain Signals into Words
 
 A hackathon project (AI + Languages track) that I built with two teammates. People with ALS and other motor conditions can lose the ability to speak, but their brains still know how. NeuroScribe takes neural activity recorded by a brain-computer interface while someone *tries* to speak and decodes it into text.
 
