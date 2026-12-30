@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm PandaPawn84 👋</h1>
 
 <p align="center">
-  <em>Aspiring medical researcher. Endlessly curious about space, math, and code. Not an expert in any of it (yet)!</em>
+  <em>Student and aspiring medical researcher. Endlessly curious about space, math, and code. Now vibecoding my own apps!</em>
 </p>
 
 <p align="center">
@@ -22,11 +22,20 @@
 - 🏈⚾ I'm playing **fantasy football for the first time** and tinkering with fantasy baseball math. Total rookie, but having a blast
 - 🍜 Big on good food and thrilling experiences
 
+## ⚡ Things I've Vibecoded
+
+| Project | What it is |
+|---|---|
+| 💡 **[Lumen](https://github.com/PandaPawn84/lumen)** | A modern flashcard app for macOS built on Anki's open-source engine. It has a "Today" screen with one Study button, streaks, and a look ahead at the week. It opens your existing Anki collections and `.apkg` decks |
+| 🔺 **[Prism](https://github.com/PandaPawn84/prism)** | A quizbowl study app. You play questions from the qbreader database, and it shows which clues you missed that come up again and again. Each clue you save turns into a flashcard in Lumen |
+| 🧠 **NeuroScribe** | A hackathon project (AI + Languages track, built with two teammates) that decodes *attempted* speech from brain-computer-interface signals into text, for people with ALS who can no longer speak. A GRU model predicts phonemes from neural data, then a dictionary and language model turn them into sentences. It hit a 13.7% phoneme error rate, with almost 80% of words correct |
+| 💪 **RepUnlock** | An iPhone app that makes you earn screen time with exercise. The camera counts your push-ups, pull-ups, squats and jumping jacks, and each rep buys minutes on the apps you've blocked. It also has streaks, daily caps, a once-a-day emergency unlock, and a midnight reset |
+
 ## 🛠️ Currently Tinkering With (Very Much a Beginner!)
 
 - 🐧 Installed **Omarchy Linux** on an old 2019 MacBook Pro to see what would happen
 - 🧱 Curious about **OS development** and bookmarking resources like the OSDev Wiki, a Rust OS blog, and the OSTEP textbook. Ask me again in a year!
-- ⚡ Dreaming of my first **vibe coding** project (no plan yet, just vibes)
+- ⚡ **Vibecoding** more apps. The dream of my first project turned into four of them (see above!)
 
 ## 🧰 Stuff I'm Exploring
 
